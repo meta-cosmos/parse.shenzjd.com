@@ -75,6 +75,13 @@ export interface ParseData {
   time?: number | string;
   uid?: string;
   music?: { author: string; avatar: string };
+
+  /** 蜜罐标记：命中黑名单。接口维持 200 宣传口径，前端据此展示带 IP 的申诉引导 */
+  honeypot?: boolean;
+  /** 蜜罐场景下的真实客户端 IP（XFF 倒数第二跳），便于误封用户截图联系号主 */
+  clientIp?: string;
+  /** 蜜罐场景下的风控原因说明 */
+  riskReason?: string;
 }
 
 export interface ApiResponse {

@@ -101,6 +101,17 @@ export default function Home() {
     data: ApiResponse | null,
     errorMsg: string = ""
   ) => {
+    // 黑名单命中时接口仍返回 200 蜜罐（msg 维持宣传口径）；
+    // 页面对可能误封的真人展示真实 IP 与触发的风控，便于截图联系号主核查。
+    if (data?.data?.honeypot) {
+      const ip = data.data.clientIp;
+      const reason = data.data.riskReason || "访问防护规则";
+      setResult(null);
+      setError(
+        `你的 IP${ip ? `（${ip}）` : ""}已触发本站「${reason}」。如属正常访问误判，请截图本页并关注公众号「神族九帝」联系号主核查。`
+      );
+      return;
+    }
     setResult(data);
     setError(errorMsg);
   };

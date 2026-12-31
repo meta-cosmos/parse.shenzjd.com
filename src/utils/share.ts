@@ -84,6 +84,53 @@ export function hasValidVideoUrl(text: string): boolean {
     "tiktok.com",
     "vm.tiktok.com",
     "vt.tiktok.com",
+    "dewu.com",
+    "dw4.co",
+    "poizon.com",
+    "mp.weixin.qq.com",
+    "zhihu.com",
+    "weixin.qq.com",
+    "channels.weixin.qq.com",
+    "yangshipin.cn",
+    "yspapp.cn",
+    "y.qq.com",
+    "music.163.com",
+    "163cn.tv",
+    "kugou.com",
+    "doubao.com",
+    "aka.doubaocdn.com",
+    "jimeng.jianying.com",
+    "klingai.com",
+    "hailuoai.com",
+    "hailuoai.video",
+    "qianwen.com",
+    "qianwen.my.cn",
+    "yb.tencent.com",
+    "yuanbao.tencent.com",
+    "butterflyai.cn",
+    "xiaoyunque.jianying.com",
+    "xyq.jianying.com",
+    "quark.cn",
+    "goofish.com",
+    "e.tb.cn",
+    "pinduoduo.com",
+    "yangkeduo.com",
+    "soulapp.cn",
+    "soulsmile.cn",
+    "pd.qq.com",
+    "capcut.cn",
+    "ulikecam.com",
+    "kwaiying.com",
+    "peiyinxiu.com",
+    "pineconemoment.com",
+    "novelquickapp.com",
+    "changdunovel.com",
+    "hongguoduanju.com",
+    "toutiao.com",
+    "m.toutiao.com",
+    "lofter.com",
+    "tv.cctv.com",
+    "tv.cctv.cn",
   ];
   const t = text.toLowerCase();
   return supported.some((d) => t.includes(d));
@@ -164,6 +211,79 @@ export function detectPlatform(text: string): VideoPlatformKey | null {
     return "tiktok";
   if (lower.includes("snssdk.com") || lower.includes("douyin.com"))
     return "douyin";
+  if (
+    lower.includes("dewu.com") ||
+    lower.includes("dw4.co") ||
+    lower.includes("poizon.com")
+  )
+    return "dewu";
+  if (lower.includes("mp.weixin.qq.com")) return "weixinmp";
+  // 视频号/拼多多为 Cookie 依赖平台（lib/cookieRequiredPlatforms.ts），默认隐藏：
+  // 识别到也不返回平台 key，让用户走「无法识别」的通用文案而非具体平台失败
+  if (
+    lower.includes("weixin.qq.com/sph/") ||
+    lower.includes("channels.weixin.qq.com")
+  )
+    return null;
+  if (lower.includes("yangshipin.cn") || lower.includes("yspapp.cn"))
+    return "yangshipin";
+  if (lower.includes("y.qq.com")) return "qqmusic";
+  if (lower.includes("music.163.com") || lower.includes("163cn.tv") || lower.includes("fn.music.163.com"))
+    return "netease";
+  if (lower.includes("kugou.com")) return "kugou";
+  if (
+    lower.includes("doubao.com") ||
+    lower.includes("doubaocdn.com")
+  )
+    return "doubao";
+  if (lower.includes("jimeng.jianying.com")) return "jimeng";
+  if (lower.includes("klingai.com") || lower.includes("klingai-share.kuaishou.com"))
+    return "kling";
+  if (lower.includes("hailuoai.com") || lower.includes("hailuoai.video"))
+    return "hailuo";
+  if (lower.includes("qianwen.com") || lower.includes("qianwen.my.cn"))
+    return "qianwen";
+  if (lower.includes("yuanbao.tencent.com") || lower.includes("yb.tencent.com"))
+    return "yuanbao";
+  if (lower.includes("butterflyai.cn")) return "xinghui";
+  if (lower.includes("xiaoyunque.jianying.com") || lower.includes("xyq.jianying.com"))
+    return "xiaoyunque";
+  if (lower.includes("quark.cn")) return "quarkai";
+  if (lower.includes("goofish.com") || lower.includes("e.tb.cn") || lower.includes("m.tb.cn") || lower.includes("item.taobao.com"))
+    return "xianyu";
+  // 拼多多为 Cookie 依赖平台（lib/cookieRequiredPlatforms.ts），默认隐藏
+  if (lower.includes("pinduoduo.com") || lower.includes("yangkeduo.com"))
+    return null;
+  if (lower.includes("soulapp.cn") || lower.includes("soulsmile.cn"))
+    return "soul";
+  if (lower.includes("pd.qq.com")) return "tencentchannel";
+  if (lower.includes("capcut.cn") || lower.includes("ulikecam.com"))
+    return "jianying";
+  if (lower.includes("kwaiying.com") || lower.includes("share.kwaiying.com"))
+    return "kwaiying";
+  if (lower.includes("peiyinxiu.com")) return "peiyinxiu";
+  if (lower.includes("pineconemoment.com")) return "songguo";
+  if (
+    lower.includes("novelquickapp.com") ||
+    lower.includes("changdunovel.com") ||
+    lower.includes("hongguoduanju.com") ||
+    lower.includes("hainanyuyue.com")
+  )
+    return "fanqie";
+  if (lower.includes("zhuanlan.zhihu.com") || lower.includes("zhihu.com"))
+    return "zhihu";
+  if (
+    lower.includes("m.toutiao.com") ||
+    lower.includes("adshare.toutiao.com") ||
+    lower.includes("toutiao.com")
+  )
+    return "toutiao";
+  if (lower.includes("lofter.com")) return "lofter";
+  if (
+    lower.includes("tv.cctv.com") ||
+    lower.includes("tv.cctv.cn")
+  )
+    return "cctv";
 
   return null;
 }

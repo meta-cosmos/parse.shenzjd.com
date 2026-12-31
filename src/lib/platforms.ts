@@ -30,6 +30,35 @@ export const PLATFORMS = {
   QUANMIN: "quanmin", // 度小视
   TIKTOK: "tiktok",
   QSMUSIC: "qsmusic", // 汽水音乐
+  DEWU: "dewu", // 得物
+  WEIXINMP: "weixinmp", // 微信公众号
+  ZHIHU: "zhihu", // 知乎
+  TOUTIAO: "toutiao", // 今日头条
+  LOFTER: "lofter", // 网易 LOFTER
+  CCTV: "cctv", // 央视
+  FINDER: "finder", // 微信视频号
+  YANGSHIPIN: "yangshipin", // 央视频
+  QQMUSIC: "qqmusic", // QQ 音乐
+  NETEASE: "netease", // 网易云音乐
+  KUGOU: "kugou", // 酷狗音乐
+  DOUBAO: "doubao", // 豆包
+  JIMENG: "jimeng", // 即梦AI
+  KLING: "kling", // 可灵AI
+  HAILUO: "hailuo", // 海螺AI
+  QIANWEN: "qianwen", // 通义千问
+  YUANBAO: "yuanbao", // 腾讯元宝
+  XINGHUI: "xinghui", // 星绘AI
+  XIAOYUNQUE: "xiaoyunque", // 小云雀AI
+  QUARKAI: "quarkai", // 夸克AI
+  XIANYU: "xianyu", // 闲鱼
+  PINDUODUO: "pinduoduo", // 拼多多
+  SOUL: "soul", // Soul
+  TENCENTCHANNEL: "tencentchannel", // 腾讯频道
+  JIANYING: "jianying", // 剪映/CapCut
+  KWAIYING: "kwaiying", // 快影
+  PEIYINXIU: "peiyinxiu", // 配音秀
+  SONGGUO: "songguo", // 松果时刻
+  FANQIE: "fanqie", // 番茄小说/红果短剧
 } as const;
 
 type PlatformKey = (typeof PLATFORMS)[keyof typeof PLATFORMS];
@@ -220,6 +249,209 @@ export const PLATFORM_INFO: Record<PlatformKey, PlatformInfoEntry> = {
     shortDomains: ["qishui.douyin.com"],
     supportsIdParse: true,
   },
+  [PLATFORMS.DEWU]: {
+    name: "得物",
+    nameEn: "Dewu",
+    domains: ["dewu.com", "poizon.com", "dw4.co"],
+    shortDomains: ["dw4.co"],
+    supportsIdParse: false,
+  },
+  [PLATFORMS.WEIXINMP]: {
+    name: "微信公众号",
+    nameEn: "WeChat MP",
+    domains: ["mp.weixin.qq.com"],
+    shortDomains: [],
+    supportsIdParse: false,
+  },
+  [PLATFORMS.ZHIHU]: {
+    name: "知乎",
+    nameEn: "Zhihu",
+    domains: ["zhihu.com", "zhuanlan.zhihu.com"],
+    shortDomains: [],
+    supportsIdParse: false,
+  },
+  [PLATFORMS.TOUTIAO]: {
+    name: "今日头条",
+    nameEn: "Toutiao",
+    domains: ["toutiao.com", "toutiaoimg.com"],
+    shortDomains: ["m.toutiao.com", "adshare.toutiao.com"],
+    supportsIdParse: true,
+  },
+  [PLATFORMS.LOFTER]: {
+    name: "网易LOFTER",
+    nameEn: "LOFTER",
+    domains: ["lofter.com"],
+    shortDomains: [],
+    supportsIdParse: false,
+  },
+  [PLATFORMS.CCTV]: {
+    name: "央视",
+    nameEn: "CCTV",
+    domains: ["tv.cctv.com", "tv.cctv.cn"],
+    shortDomains: [],
+    supportsIdParse: false,
+  },
+  [PLATFORMS.FINDER]: {
+    name: "微信视频号",
+    nameEn: "WeChat Channels",
+    domains: ["weixin.qq.com", "channels.weixin.qq.com"],
+    shortDomains: ["weixin.qq.com"],
+    supportsIdParse: false,
+  },
+  [PLATFORMS.YANGSHIPIN]: {
+    name: "央视频",
+    nameEn: "Yangshipin",
+    domains: ["yangshipin.cn", "yspapp.cn"],
+    shortDomains: ["yspapp.cn"],
+    supportsIdParse: false,
+  },
+  [PLATFORMS.QQMUSIC]: {
+    name: "QQ音乐",
+    nameEn: "QQ Music",
+    domains: ["y.qq.com"],
+    shortDomains: [],
+    supportsIdParse: false,
+  },
+  [PLATFORMS.NETEASE]: {
+    name: "网易云音乐",
+    nameEn: "NetEase Music",
+    domains: ["music.163.com", "163cn.tv"],
+    shortDomains: ["163cn.tv"],
+    supportsIdParse: false,
+  },
+  [PLATFORMS.KUGOU]: {
+    name: "酷狗音乐",
+    nameEn: "Kugou Music",
+    domains: ["kugou.com"],
+    shortDomains: ["t1.kugou.com"],
+    supportsIdParse: false,
+  },
+  [PLATFORMS.DOUBAO]: {
+    name: "豆包",
+    nameEn: "Doubao",
+    domains: ["doubao.com", "doubaocdn.com"],
+    shortDomains: ["aka.doubaocdn.com"],
+    supportsIdParse: false,
+  },
+  [PLATFORMS.JIMENG]: {
+    name: "即梦AI",
+    nameEn: "Jimeng",
+    domains: ["jimeng.jianying.com"],
+    shortDomains: [],
+    supportsIdParse: false,
+  },
+  [PLATFORMS.KLING]: {
+    name: "可灵AI",
+    nameEn: "Kling",
+    domains: ["klingai.com", "klingai-share.kuaishou.com"],
+    shortDomains: [],
+    supportsIdParse: false,
+  },
+  [PLATFORMS.HAILUO]: {
+    name: "海螺AI",
+    nameEn: "Hailuo",
+    domains: ["hailuoai.com", "hailuoai.video"],
+    shortDomains: [],
+    supportsIdParse: false,
+  },
+  [PLATFORMS.QIANWEN]: {
+    name: "通义千问",
+    nameEn: "Qianwen",
+    domains: ["qianwen.com", "qianwen.my.cn"],
+    shortDomains: [],
+    supportsIdParse: false,
+  },
+  [PLATFORMS.YUANBAO]: {
+    name: "腾讯元宝",
+    nameEn: "Yuanbao",
+    domains: ["yuanbao.tencent.com", "yb.tencent.com"],
+    shortDomains: ["yb.tencent.com"],
+    supportsIdParse: false,
+  },
+  [PLATFORMS.XINGHUI]: {
+    name: "星绘AI",
+    nameEn: "Xinghui",
+    domains: ["butterflyai.cn"],
+    shortDomains: [],
+    supportsIdParse: false,
+  },
+  [PLATFORMS.XIAOYUNQUE]: {
+    name: "小云雀AI",
+    nameEn: "Xiaoyunque",
+    domains: ["xiaoyunque.jianying.com", "xyq.jianying.com"],
+    shortDomains: [],
+    supportsIdParse: false,
+  },
+  [PLATFORMS.QUARKAI]: {
+    name: "夸克AI",
+    nameEn: "Quark AI",
+    domains: ["quark.cn"],
+    shortDomains: [],
+    supportsIdParse: false,
+  },
+  [PLATFORMS.XIANYU]: {
+    name: "闲鱼",
+    nameEn: "Xianyu",
+    domains: ["goofish.com", "tb.cn", "item.taobao.com"],
+    shortDomains: ["e.tb.cn", "m.tb.cn"],
+    supportsIdParse: false,
+  },
+  [PLATFORMS.PINDUODUO]: {
+    name: "拼多多",
+    nameEn: "Pinduoduo",
+    domains: ["pinduoduo.com", "yangkeduo.com"],
+    shortDomains: [],
+    supportsIdParse: false,
+  },
+  [PLATFORMS.SOUL]: {
+    name: "Soul",
+    nameEn: "Soul",
+    domains: ["soulapp.cn", "soulsmile.cn"],
+    shortDomains: [],
+    supportsIdParse: false,
+  },
+  [PLATFORMS.TENCENTCHANNEL]: {
+    name: "腾讯频道",
+    nameEn: "Tencent Channel",
+    domains: ["pd.qq.com"],
+    shortDomains: ["pd.qq.com"],
+    supportsIdParse: false,
+  },
+  [PLATFORMS.JIANYING]: {
+    name: "剪映",
+    nameEn: "Jianying",
+    domains: ["capcut.cn", "ulikecam.com"],
+    shortDomains: [],
+    supportsIdParse: false,
+  },
+  [PLATFORMS.KWAIYING]: {
+    name: "快影",
+    nameEn: "Kwaiying",
+    domains: ["kwaiying.com", "gifshow.com"],
+    shortDomains: ["share.kwaiying.com"],
+    supportsIdParse: false,
+  },
+  [PLATFORMS.PEIYINXIU]: {
+    name: "配音秀",
+    nameEn: "Peiyinxiu",
+    domains: ["peiyinxiu.com"],
+    shortDomains: [],
+    supportsIdParse: false,
+  },
+  [PLATFORMS.SONGGUO]: {
+    name: "松果时刻",
+    nameEn: "Pinecone Moment",
+    domains: ["pineconemoment.com"],
+    shortDomains: ["m.pineconemoment.com"],
+    supportsIdParse: false,
+  },
+  [PLATFORMS.FANQIE]: {
+    name: "番茄/红果",
+    nameEn: "Fanqie",
+    domains: ["novelquickapp.com", "changdunovel.com", "hongguoduanju.com", "hainanyuyue.com"],
+    shortDomains: [],
+    supportsIdParse: false,
+  },
 };
 
 // 从 URL 识别平台
@@ -307,6 +539,72 @@ export const ALL_DOMAINS: string[] = [
   "tiktok.com",
   "vm.tiktok.com",
   "vt.tiktok.com",
+  // 得物
+  "dewu.com",
+  "poizon.com",
+  "dw4.co",
+  // 微信公众号
+  "mp.weixin.qq.com",
+  // 知乎
+  "zhihu.com",
+  // 今日头条
+  "toutiao.com",
+  "m.toutiao.com",
+  "adshare.toutiao.com",
+  // 网易 LOFTER
+  "lofter.com",
+  // 央视
+  "tv.cctv.com",
+  "tv.cctv.cn",
+  // 微信视频号
+  "weixin.qq.com",
+  "channels.weixin.qq.com",
+  // 央视频
+  "yangshipin.cn",
+  "yspapp.cn",
+  // 音乐平台
+  "y.qq.com",
+  "music.163.com",
+  "163cn.tv",
+  "kugou.com",
+  "t1.kugou.com",
+  // AI 生成内容平台
+  "doubao.com",
+  "doubaocdn.com",
+  "aka.doubaocdn.com",
+  "jimeng.jianying.com",
+  "klingai.com",
+  "klingai-share.kuaishou.com",
+  "hailuoai.com",
+  "hailuoai.video",
+  "qianwen.com",
+  "qianwen.my.cn",
+  "yuanbao.tencent.com",
+  "yb.tencent.com",
+  "butterflyai.cn",
+  "xiaoyunque.jianying.com",
+  "xyq.jianying.com",
+  "quark.cn",
+  // 长尾平台
+  "goofish.com",
+  "e.tb.cn",
+  "m.tb.cn",
+  "item.taobao.com",
+  "pinduoduo.com",
+  "yangkeduo.com",
+  "soulapp.cn",
+  "soulsmile.cn",
+  "pd.qq.com",
+  "capcut.cn",
+  "ulikecam.com",
+  "kwaiying.com",
+  "gifshow.com",
+  "peiyinxiu.com",
+  "pineconemoment.com",
+  "novelquickapp.com",
+  "changdunovel.com",
+  "hongguoduanju.com",
+  "hainanyuyue.com",
   // 短链接域名
   "v.douyin.com",
   "v.kuaishou.com",

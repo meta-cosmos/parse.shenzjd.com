@@ -160,6 +160,195 @@ export const VIDEO_PLATFORMS = {
     gradient: "from-[#010101] to-[#25f4ee]",
     logo: "/logos/tiktok.png",
   },
+  dewu: {
+    name: "得物",
+    emoji: "👟",
+    color: "#1ec7a0",
+    gradient: "from-[#1ec7a0] to-[#0b8065]",
+  },
+  weixinmp: {
+    name: "微信公众号",
+    emoji: "💬",
+    color: "#07c160",
+    gradient: "from-[#07c160] to-[#06ad56]",
+  },
+  zhihu: {
+    name: "知乎",
+    emoji: "知",
+    color: "#0084ff",
+    gradient: "from-[#0084ff] to-[#0068d6]",
+  },
+  toutiao: {
+    name: "今日头条",
+    emoji: "📰",
+    color: "#ff0000",
+    gradient: "from-[#ff0000] to-[#ff4d4d]",
+  },
+  lofter: {
+    name: "LOFTER",
+    emoji: "🎨",
+    color: "#4c9a2a",
+    gradient: "from-[#4c9a2a] to-[#2e7d32]",
+  },
+  cctv: {
+    name: "央视",
+    emoji: "📺",
+    color: "#1a3c8f",
+    gradient: "from-[#1a3c8f] to-[#3f6fd8]",
+  },
+  finder: {
+    name: "视频号",
+    emoji: "🌅",
+    color: "#fa9d3b",
+    gradient: "from-[#fa9d3b] to-[#fa5d3b]",
+  },
+  yangshipin: {
+    name: "央视频",
+    emoji: "🛰️",
+    color: "#c7a253",
+    gradient: "from-[#c7a253] to-[#9a7a2e]",
+  },
+  qqmusic: {
+    name: "QQ音乐",
+    emoji: "🐧",
+    color: "#31c27c",
+    gradient: "from-[#31c27c] to-[#1faa64]",
+  },
+  netease: {
+    name: "网易云音乐",
+    emoji: "🎶",
+    color: "#c20c0c",
+    gradient: "from-[#c20c0c] to-[#e33]",
+  },
+  kugou: {
+    name: "酷狗音乐",
+    emoji: "🐶",
+    color: "#2ca6e0",
+    gradient: "from-[#2ca6e0] to-[#1a7fb3]",
+  },
+  doubao: {
+    name: "豆包",
+    emoji: "🫘",
+    color: "#4d6bfe",
+    gradient: "from-[#4d6bfe] to-[#7c8cff]",
+  },
+  jimeng: {
+    name: "即梦AI",
+    emoji: "🖼️",
+    color: "#6c5ce7",
+    gradient: "from-[#6c5ce7] to-[#a29bfe]",
+  },
+  kling: {
+    name: "可灵AI",
+    emoji: "🎬",
+    color: "#111827",
+    gradient: "from-[#111827] to-[#374151]",
+  },
+  hailuo: {
+    name: "海螺AI",
+    emoji: "🐚",
+    color: "#2d8cf0",
+    gradient: "from-[#2d8cf0] to-[#5cadff]",
+  },
+  qianwen: {
+    name: "通义千问",
+    emoji: "✨",
+    color: "#615ced",
+    gradient: "from-[#615ced] to-[#8b7cf8]",
+  },
+  yuanbao: {
+    name: "腾讯元宝",
+    emoji: "💠",
+    color: "#0052d9",
+    gradient: "from-[#0052d9] to-[#3d7bff]",
+  },
+  xinghui: {
+    name: "星绘AI",
+    emoji: "⭐",
+    color: "#7c4dff",
+    gradient: "from-[#7c4dff] to-[#b388ff]",
+  },
+  xiaoyunque: {
+    name: "小云雀AI",
+    emoji: "🐦",
+    color: "#1fbf92",
+    gradient: "from-[#1fbf92] to-[#5ad8b0]",
+  },
+  quarkai: {
+    name: "夸克AI",
+    emoji: "🔍",
+    color: "#5a68ff",
+    gradient: "from-[#5a68ff] to-[#8f9aff]",
+  },
+  xianyu: {
+    name: "闲鱼",
+    emoji: "🐟",
+    color: "#ffe411",
+    gradient: "from-[#ffe411] to-[#ffd700]",
+  },
+  pinduoduo: {
+    name: "拼多多",
+    emoji: "🛒",
+    color: "#e22e1f",
+    gradient: "from-[#e22e1f] to-[#ff6b5a]",
+  },
+  soul: {
+    name: "Soul",
+    emoji: "👻",
+    color: "#3b4bce",
+    gradient: "from-[#3b4bce] to-[#6c7cff]",
+  },
+  tencentchannel: {
+    name: "腾讯频道",
+    emoji: "💬",
+    color: "#2b6cff",
+    gradient: "from-[#2b6cff] to-[#5f93ff]",
+  },
+  jianying: {
+    name: "剪映",
+    emoji: "✂️",
+    color: "#0aa2c0",
+    gradient: "from-[#0aa2c0] to-[#3ddcff]",
+  },
+  kwaiying: {
+    name: "快影",
+    emoji: "🎥",
+    color: "#ff7a00",
+    gradient: "from-[#ff7a00] to-[#ffa94d]",
+  },
+  peiyinxiu: {
+    name: "配音秀",
+    emoji: "🎙️",
+    color: "#8e44ad",
+    gradient: "from-[#8e44ad] to-[#bd6fe0]",
+  },
+  songguo: {
+    name: "松果时刻",
+    emoji: "🌰",
+    color: "#d97b29",
+    gradient: "from-[#d97b29] to-[#f2a55f]",
+  },
+  fanqie: {
+    name: "番茄/红果",
+    emoji: "🍅",
+    color: "#f04124",
+    gradient: "from-[#f04124] to-[#ff7a5c]",
+  },
 } as const;
 
 export type VideoPlatformKey = keyof typeof VIDEO_PLATFORMS;
+
+/**
+ * 默认隐藏的平台（Cookie 依赖，见 lib/cookieRequiredPlatforms.ts）。
+ * 服务端闸门按 env 动态放行；前端是静态构建读不到服务端 env，
+ * 因此展示层（首页平台列表/sitemap//platform/[key]/middleware）统一
+ * 用 ENABLED_VIDEO_PLATFORMS 过滤。服务端配好对应 Cookie 后，
+ * 从这里移除 key 并重新构建即可恢复展示。
+ */
+export const HIDDEN_PLATFORM_KEYS: readonly string[] = ["finder", "pinduoduo"];
+
+export const ENABLED_VIDEO_PLATFORMS = Object.fromEntries(
+  Object.entries(VIDEO_PLATFORMS).filter(
+    ([key]) => !HIDDEN_PLATFORM_KEYS.includes(key)
+  )
+) as unknown as typeof VIDEO_PLATFORMS;
